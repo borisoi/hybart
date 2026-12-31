@@ -3,11 +3,12 @@ import Base from '../../layouts/Base.astro';
 import { getCollection, render } from 'astro:content';
 
 export async function getStaticPaths() {
-  const posts = (await getCollection('blog')).sort(
-    (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
-  );
+  const all = await getCollection('blog');
+  const posts = all
+    .filter((p) => !p.data.unlisted)
+    .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
   const n = posts.length;
-  return posts.map((post, i) => ({
+  const listed = posts.map((post, i) => ({
     params: { id: post.id },
     props: {
       post,
@@ -15,6 +16,11 @@ export async function getStaticPaths() {
       next: i < n - 1 ? { id: posts[i + 1].id, title: posts[i + 1].data.title } : null,
     },
   }));
+  // unlisted posts get a page but no neighbours, and no listed post links to them
+  const unlisted = all
+    .filter((p) => p.data.unlisted)
+    .map((post) => ({ params: { id: post.id }, props: { post, prev: null, next: null } }));
+  return [...listed, ...unlisted];
 }
 
 const { post, prev, next } = Astro.props;
@@ -22,11 +28,11 @@ const { Content } = await render(post);
 const fmt = (d: Date) =>
   d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 ---
-<Base title={post.data.title} description={post.data.excerpt} image={post.data.cover} accent="var(--c-blog)" crumb="Blog" crumbHref="/blog" wide>
+<Base title={post.data.title} description={post.data.excerpt} image={post.data.cover} accent="var(--c-blog)" crumb="Blog" crumbHref="/blog" wide noindex={post.data.unlisted}>
   <article class="post">
     <p class="meta">{fmt(post.data.date)} · Boris Oicherman</p>
     <h1>{post.data.title}</h1>
-    <div class="prose">
+    <div class="prose" data-media-anchor={post.data.mediaAnchor}>
       <Content />
     </div>
   </article>
@@ -67,6 +73,8 @@ const fmt = (d: Date) =>
     .post-nav a { max-width: 50%; }
     .post-nav .t { font-size: 16px; }
   }
+  .post :global(p.rosette + h4 + ul) { display: flow-root; }
+  .post :global(.prose h5) { font-size: 18px; line-height: 1.25; font-weight: 600; margin: 32px 0 10px; }
   .post.narrow { max-width: 72ch; margin-inline: auto; }
   .post :global(.prose img) { border-radius: 22px; margin: 0 auto 20px; width: 100%; }
   .post :global(.prose iframe) { border-radius: 22px; width: 100%; }
@@ -265,9 +273,11 @@ const fmt = (d: Date) =>
     const groups = [];
     let curMedia = null;
     let chunkStart = null;
+    let lastText = null;
+    const near = prose.dataset.mediaAnchor === 'near';
     for (const el of Array.from(prose.children)) {
       if (isMediaEl(el)) {
-        if (!curMedia) { curMedia = { els: [], anchor: chunkStart }; groups.push(curMedia); }
+        if (!curMedia) { curMedia = { els: [], anchor: near ? lastText : chunkStart }; groups.push(curMedia); }
         curMedia.els.push(el);
       } else if (isCaption(el) && curMedia) {
         el.classList.add('cap');
@@ -275,6 +285,7 @@ const fmt = (d: Date) =>
       } else {
         if (curMedia) { curMedia = null; chunkStart = null; }
         if (!chunkStart) chunkStart = el;
+        lastText = el;
       }
     }
     for (const g of groups) {

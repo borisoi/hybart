@@ -9,8 +9,9 @@ interface Props {
   crumb?: string; // section name shown as "Hybrid Arts/<crumb>"
   crumbHref?: string; // make the crumb a link (on subpages)
   wide?: boolean; // full-width layout
+  noindex?: boolean; // keep the page out of search engines
 }
-const { title, description, image, accent, crumb, crumbHref, wide } = Astro.props;
+const { title, description, image, accent, crumb, crumbHref, wide, noindex } = Astro.props;
 const year = new Date().getFullYear();
 const SITE = Astro.site ?? new URL('https://hyb.art');
 const ogTitle = title === 'Hybrid Arts' ? title : `${title} — Hybrid Arts`;
@@ -28,6 +29,7 @@ const ogImage = new URL(image ?? '/images/og-default.jpg', SITE).href;
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title === 'Hybrid Arts' ? title : `${title} — Hybrid Arts`}</title>
   <meta name="description" content={desc} />
+  {noindex && <meta name="robots" content="noindex, nofollow" />}
   <link rel="canonical" href={canonical} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />

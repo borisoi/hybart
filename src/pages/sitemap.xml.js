@@ -6,7 +6,7 @@ export async function GET({ site }) {
   const statics = ['/', '/art', '/music', '/consulting', '/blog', '/about', '/faq', '/contact'];
   const art = (await getCollection('art')).map((p) => `/art/${p.id}`);
   const music = (await getCollection('music')).map((p) => `/music/${p.id}`);
-  const blog = (await getCollection('blog')).map((p) => `/blog/${p.id}`);
+  const blog = (await getCollection('blog', (p) => !p.data.unlisted)).map((p) => `/blog/${p.id}`);
   const consulting = (await getCollection('testimonials')).map((t) => `/consulting/${t.id}`);
 
   const paths = [...statics, ...art, ...music, ...blog, ...consulting];
