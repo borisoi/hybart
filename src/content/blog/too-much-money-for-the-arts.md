@@ -66,7 +66,7 @@ The cumulative ten-year need of the 59 organizations is $607M. In the same perio
 
 <mark>By this measure, the arts ecosystem in the Cincinnati metro is overfunded at 1.8 times its need, by about $47M a year on average.</mark>
 
-So why are we, nonprofit execs and fundraisers, not happy? That’s because this overfunding is extremely unevenly distributed. Take a look at this chart (see the end of this post for the math):
+So why are we, nonprofit execs and fundraisers, not happy? That’s because this overfunding is extremely unevenly distributed. Take a look at this chart (see the end of this post for the math and link to source data):
 
 ![Bar chart of giving received divided by need, for four groups of organizations sorted by need per dollar of activity. Under 25 cents: 3.2 times (11 organizations, need $29M, given $91M). 25 to 50 cents: 2.1 times (20 organizations, need $335M, given $705M). 50 to 75 cents: 1.1 times (17 organizations, need $193M, given $216M). Over 75 cents: 1.2 times (11 organizations, need $50M, given $62M).](/images/too-much-money-fig-1.png)
 
