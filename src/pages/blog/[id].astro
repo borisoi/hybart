@@ -25,15 +25,30 @@ export async function getStaticPaths() {
 
 const { post, prev, next } = Astro.props;
 const { Content } = await render(post);
+
+// The opening image (with its credit line, if any) sits above the title, centered.
+// It is lifted out of the post's HTML at build time, so the page never jumps.
+const html = post.rendered?.html ?? '';
+const m = html.match(
+  /^(\s*(?:<h[1-6][^>]*>(?:(?!<\/h[1-6]>)[\s\S])*<\/h[1-6]>\s*)?)<p>((?:<a [^>]*>)?<img [^>]*>(?:<\/a>)?)<\/p>\s*(?:<p>(<small>(?:(?!<\/p>)[\s\S])*<\/small>)<\/p>)?/
+);
+const lead = m && !/rosette/i.test(m[2]) ? { media: m[2], credit: m[3] } : null;
+const body = lead ? m![1] + html.slice(m![0].length) : null;
 const fmt = (d: Date) =>
   d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
 ---
 <Base title={post.data.title} description={post.data.excerpt} image={post.data.cover} accent="var(--c-blog)" crumb="Blog" crumbHref="/blog" wide noindex={post.data.unlisted}>
+  {lead && (
+    <figure class="lead">
+      <Fragment set:html={lead.media} />
+      {lead.credit && <figcaption set:html={lead.credit} />}
+    </figure>
+  )}
   <article class="post">
     <p class="meta">{fmt(post.data.date)} · Boris Oicherman</p>
     <h1>{post.data.title}</h1>
     <div class="prose" data-media-anchor={post.data.mediaAnchor} data-emphasis={post.data.emphasis}>
-      <Content />
+      {body !== null ? <Fragment set:html={body} /> : <Content />}
     </div>
   </article>
   <nav class="post-nav">
@@ -54,6 +69,9 @@ const fmt = (d: Date) =>
 </Base>
 
 <style>
+  .lead { margin: 28px auto 0; text-align: center; }
+  .lead :global(img) { width: auto; max-width: min(100%, 960px); max-height: 64vh; margin: 0 auto; border-radius: 22px; }
+  .lead figcaption { max-width: 72ch; margin: 12px auto 0; color: var(--muted); line-height: 1.45; }
   .post .meta { color: var(--muted); font-size: 14px; margin: 48px 0 0; }
   .post h1 { margin-top: 8px; max-width: 26ch; }
   .post-nav {
@@ -299,13 +317,15 @@ const fmt = (d: Date) =>
       g.el = wrap;
     }
 
+    const leadImg = document.querySelector('.lead img');
+    const mediaCount = groups.length + (leadImg ? 1 : 0);
     // essays (little media) read as a centered single column
-    document.querySelector('.post')?.classList.toggle('narrow', groups.length < 3);
+    document.querySelector('.post')?.classList.toggle('narrow', mediaCount < 3);
 
     const place = () => {
       if (!groups.length) return;
       // posts with little media read better as a single column — media stays inline
-      if (groups.length < 3 || window.matchMedia('(max-width: 860px)').matches) {
+      if (mediaCount < 3 || window.matchMedia('(max-width: 860px)').matches) {
         prose.classList.remove('cols');
         groups.forEach((g) => { g.el.style.top = ''; });
         prose.style.minHeight = '';
@@ -332,7 +352,7 @@ const fmt = (d: Date) =>
     schedule();
 
     // 4. lightbox for images and gallery images (same as art pages), rosettes excluded
-    const zoomables = Array.from(prose.querySelectorAll('img')).filter(
+    const zoomables = [...(leadImg ? [leadImg] : []), ...prose.querySelectorAll('img')].filter(
       (im) => !im.closest('a') && !im.closest('.rosette')
     );
     if (zoomables.length) {
