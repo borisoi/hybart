@@ -17,8 +17,8 @@ emphasis: large
 
   - I propose to calculate “need” as the charitable giving a nonprofit organization requires to function.
   - I then compare that need with the 10-year charitable giving to 59 arts nonprofits in the Cincinnati metro, and conclude that:
-  - These organizations received cumulatively 1.8 times their need, or about $47M a year on average.
-  - About 93% of the extra giving went to the least dependent organizations.
+  - These organizations received cumulatively 1.8 times more than they need, or about $47M a year on average.
+  - About 93% of the extra giving went to organizations who depend on charity the least.
   - Existing wealth predicts who gets the extra funding: the wealthiest third received about 74% of it and grew, while the other two thirds shrank.
   - Funding that gives every organization without wealth a basic level of financial security takes raising only about $5M a year for ten years.
 
