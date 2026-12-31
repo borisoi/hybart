@@ -44,6 +44,11 @@ header.site .mark { font-weight: 500; font-size: 19px; text-decoration: none; le
 header.site .crumb { font-weight: 500; font-size: 19px; letter-spacing: -0.01em; color: var(--accent, var(--ink)); }
 header.site .crumb a { color: inherit; text-decoration: none; }
 header.site.wide { max-width: none; padding-left: 40px; padding-right: 40px; }
+/* subpages: the path ends with the page title, on one line, cut short before the menu button */
+header.site:has(.here) { flex-wrap: nowrap; padding-right: 150px; }
+header.site:has(.here) > * { flex: none; }
+header.site .crumb.here { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 640px) { header.site:has(.here) { padding-right: 110px; } }
 main.wide { max-width: none; padding: 0 40px; }
 
 /* footer */

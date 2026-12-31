@@ -7,7 +7,7 @@ interface Props {
   image?: string; // social share image (cover); falls back to the default
   accent?: string; // css color for --accent on this page
   crumb?: string; // section name shown as "Hybrid Arts/<crumb>"
-  crumbHref?: string; // make the crumb a link (on subpages)
+  crumbHref?: string; // make the crumb a link (on subpages); the page title then follows it in the path
   wide?: boolean; // full-width layout
   noindex?: boolean; // keep the page out of search engines
 }
@@ -80,6 +80,9 @@ const ogImage = new URL(image ?? '/images/og-default.jpg', SITE).href;
     <a class="mark" href="/">Hybrid Arts</a>
     {crumb && (
       <span class="crumb">/{crumbHref ? <a href={crumbHref}>{crumb}</a> : crumb}</span>
+    )}
+    {crumb && crumbHref && (
+      <span class="crumb here" aria-current="page" title={title}>/{title}</span>
     )}
   </header>
   <CmyMenu />
