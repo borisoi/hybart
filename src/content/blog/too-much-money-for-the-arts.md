@@ -5,7 +5,7 @@ slug: too-much-money-for-the-arts
 excerpt: "The less an organization depends on charity, the more it gets relative to its need."
 unlisted: true
 mediaAnchor: near
-emphasis: indent
+emphasis: large
 ---
 
 ### **Learnings from ten years of arts funding in Cincinnati**
@@ -26,9 +26,7 @@ Imagine two organizations requesting $10,000 to buy gallery equipment: one is a 
 
 If, as my intuition suggests, they don’t, is there a way to measure that need in real terms? And once we know that, what would we do with this measure?
 
-And so I went down the rabbit hole of asking: how much money does the arts ecosystem in Cincinnati need at any given time, and how does that compare to the dollars it actually receives from philanthropy? The very unexpected answer I found at the bottom of it is:
-
-<mark>The arts ecosystem in town is substantially overfunded.</mark>
+And so I went down the rabbit hole of asking: how much money does the arts ecosystem in Cincinnati need at any given time, and how does that compare to the dollars it actually receives from philanthropy? The very unexpected answer I found at the bottom of it is: the arts ecosystem in town is substantially overfunded.
 
 This conclusion may well seem nonsensical to most nonprofit executives and fundraising professionals, but it is nevertheless true.
 
@@ -38,9 +36,9 @@ This conclusion may well seem nonsensical to most nonprofit executives and fundr
 
 I began by defining *need* as a measure of how much a nonprofit requires in charitable giving to function. It derives from the same intuition: what happens to an organization that does not receive a grant? On one end of the scale, for organizations with no funding alternatives or reserves, the consequence can be as bad as the organization going under and ceasing operation. On the other end, an organization with substantial funding alternatives and reserves may feel no consequences at all.
 
-<mark>The assumption that follows is that an organization only really *needs* charitable dollars to 1) cover the income gap between earned income and its budget, and 2) be able to hold a reasonable reserve.</mark>
+The assumption that follows is that an organization only really *needs* charitable dollars to 1) cover the income gap between earned income and its budget, and 2) be able to hold a reasonable reserve. Everything on top of that is “nice to have”.
 
-Everything on top of that is “nice to have”. For example, an organization with a large endowment, its own building and significant ticket sales needs less charity than an organization of the same size but without those.
+<mark>For example, an organization with a large endowment, its own building and significant ticket sales needs less charity than an organization of the same size but without those.</mark>
 
 Need is therefore calculated as the annual budget plus reserve minus earned income. It also assumes that, if charitable giving suddenly stops, each organization first uses up the spendable wealth it already has (physical assets and endowment principal are left out). This logic is quite similar to “demonstrated need” in the student aid terminology (yes, I do have a child in college).
 
@@ -89,7 +87,9 @@ The extra dollars had to end up somewhere on the balance sheet. The following tw
 
 These are the same organizations, divided into three groups of 19, 20 and 20 sorted by their wealth entering 2015, measured as the ratio of their assets to annual budget. Figure 2 looks at what happened to the organizational budgets, Figure 3 - to their assets. Both combined show the organizations’ growth over the ten years.
 
-Organizations which entered the decade with the most assets relative to their size were given cumulatively $349M above their ten-year need. The median organization in this group increased its budget by 23% in real terms, and added the equivalent of about ten months of 2015 operation to its assets.
+<mark>Organizations which entered the decade with the most assets relative to their size were given cumulatively $349M above their ten-year need.</mark>
+
+The median organization in this group increased its budget by 23% in real terms, and added the equivalent of about ten months of 2015 operation to its assets.
 
 The middle third’s budgets declined about 6%, and their assets grew by the equivalent of about four and a half months. Organizations in the poorest third shrank their budgets by 10% and increased their assets by about seven weeks, all in real terms.
 
@@ -102,9 +102,10 @@ To summarize what we’ve learned so far:
 - Between 2015 and 2024, the arts in the Cincinnati metro were overfunded at 1.8 times their need, or by about $47M a year on average.
 - About 93% of this overfunding went to the 32 organizations that depend on charity the least.
 - The organizations that depend on charity the most received just enough to survive, 1.1 to 1.2 times their need. Giving to them rose 23% in dollars against 30% inflation, and their median budget shrank 10% in real terms.
-- The variable that predicts the overfunding distribution the best is existing wealth: the third of organizations that entered the decade with the most assets relative to their size received about 74% of the “extra” giving, and are the only ones whose budget grew faster (and substantially so) than inflation.
+- <mark>The variable that predicts the overfunding distribution the best is existing wealth:</mark>
+- the third of organizations that entered the decade with the most assets relative to their size received about 74% of the “extra” giving, and are the only ones whose budget grew faster (and substantially so) than inflation.
 
-<mark>Fundraising is unfair and inequitable, almost by definition.</mark>
+Fundraising is unfair and inequitable, almost by definition.
 
 Making this write-up into a rant on inequity in arts philanthropy doesn’t feel very interesting or useful: anyone who makes a living in arts nonprofits knows this inequity as their daily lived experience already. But it is useful to understand how this situation came about.
 
@@ -112,7 +113,7 @@ Most organizations I call “wealthy” in my analysis are products of a very pa
 
 Despite how this might appear by now, I am not against overfunding cultural institutions; every dollar going to the arts is well spent. Overfunding is a good thing: it is what allows an organization to evolve, and not just survive. Need, as I measure it, pays for staying open. Everything above it pays for getting better. The system of arts philanthropy is doing exactly what it was set up to do, keeping legacy cultural institutions living and evolving, as they should.
 
-<mark>What *is* bad, and what *is* the reason most nonprofit executives are perpetually mad at philanthropy, is that what’s normal for one group of institutions is an unachievable luxury for the others.</mark>
+What *is* bad, and what *is* the reason most nonprofit executives are perpetually mad at philanthropy, is that what’s normal for one group of institutions is an unachievable luxury for the others.
 
 What our philanthropy did not evolve to do is to support dozens of new cultural institutions that artists, curators, communities and activists establish to do things that large institutions don’t: new services, in places and with people the large ones don’t reach. They are not adequately supported by the existing philanthropy because it was never designed for them.
 
@@ -168,11 +169,11 @@ It would do three things at once.
 - It would own buildings and rent them to organizations at stable prices, functioning as a cultural land trust.
 - And it would fund, by the rule of need and security, the organizations that lack wealth of their own.
 
-<mark>One principle runs through all of it: every dollar should serve all values at once.</mark>
+One principle runs through all of it: every dollar should serve all values at once.
 
 A collectively owned building houses a new organization and shields an existing one from a rent increase. The fund that covers a bad year also pays for benefits, incubation and shared services. The governance structure should ensure that the foundation remains true to its goals and does not succumb to lobbying and financial pressures of legacy philanthropy and politics.
 
-<mark>Interestingly, these ideas are not new to Cincinnati.</mark>
+Interestingly, these ideas are not new to Cincinnati.
 
 What we know today as ArtsWave began with the Tafts offering $1M to endow the arts in 1927 if the city matched it with $2.5M, and 3,700 residents did. Oregon, Ontario and San Francisco run versions of the same idea now.
 
@@ -184,7 +185,7 @@ To see whether this is financially feasible, I replayed the 2015-2024 decade as 
 
 This money covers the bad years of every supported organization, lets their budgets grow at least 1% a year after inflation, brings each one’s reserve up to at least three months of budget (a one-time $0.9M, paid over years six to ten), brings their workers to the benefits only the largest institutions can afford today, incubates new organizations and runs shared services. That is 9 cents of every dollar the region already gave above need.
 
-<mark>An endowment of $15M, together with many recurring contributions by small donors, carries the program permanently (Figure 4).</mark>
+An endowment of $15M, together with many recurring contributions by small donors, carries the program permanently (Figure 4).
 
 Building it takes ten years: 26,000 households giving $15 a month, major gifts rising from $0.3M to $1.6M a year, $13M over the ten years. After the tenth year it spends 5% of the endowment plus what donors give each year, and major gifts keep adding to the endowment.
 
@@ -194,7 +195,7 @@ Building it takes ten years: 26,000 households giving $15 a month, major gifts r
 
 Replayed on Figures 2 and 3, the decade would have looked like this (Figures 5 and 6).
 
-<mark>The wealthiest third stays ahead. The other two thirds grow where they had shrunk, and every supported organization holds a reserve of at least three months.</mark>
+The wealthiest third stays ahead. The other two thirds grow where they had shrunk, and every supported organization holds a reserve of at least three months.
 
 ![Figure 2 with a second bar for each group showing a minimum growth of 1% a year. Poorest third: from down 10% to up 8%. Middle third: from down 6% to up 8%. Wealthiest third: unchanged at up 23%.](/images/too-much-money-fig-5.png)
 
@@ -204,9 +205,7 @@ Replayed on Figures 2 and 3, the decade would have looked like this (Figures 5 a
 
 <small>Figure 6. Figure 3 replayed with a minimum reserve of three months.</small>
 
-These are just sketch numbers, but the order of magnitude is what matters. The region already gives $47M a year above what its arts organizations need to survive, allowing only a handful of organizations to thrive.
-
-<mark>Allowing everyone else to thrive too would have only taken about $4M a year for ten years.</mark>
+<mark>These are just sketch numbers, but the order of magnitude is what matters. The region already gives $47M a year above what its arts organizations need to survive, allowing only a handful of organizations to thrive. Allowing everyone else to thrive too would have only taken about $4M a year for ten years.</mark>
 
 ![Too Much Money for the Arts?](/images/d-rosette-new8.png)
 
