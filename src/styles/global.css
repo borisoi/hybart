@@ -47,6 +47,7 @@ header.site.wide { max-width: none; padding-left: 40px; padding-right: 40px; }
 /* subpages: the path ends with the page title, on one line, cut short before the menu button */
 header.site:has(.here) { flex-wrap: nowrap; padding-right: 150px; }
 header.site:has(.here) > * { flex: none; }
+header.site:has(.here) .crumb:not(.here) { color: var(--ink); } /* only the current page is in color */
 header.site .crumb.here { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 @media (max-width: 640px) { header.site:has(.here) { padding-right: 110px; } }
 main.wide { max-width: none; padding: 0 40px; }
