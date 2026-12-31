@@ -32,7 +32,7 @@ const fmt = (d: Date) =>
   <article class="post">
     <p class="meta">{fmt(post.data.date)} · Boris Oicherman</p>
     <h1>{post.data.title}</h1>
-    <div class="prose" data-media-anchor={post.data.mediaAnchor}>
+    <div class="prose" data-media-anchor={post.data.mediaAnchor} data-emphasis={post.data.emphasis}>
       <Content />
     </div>
   </article>
@@ -74,6 +74,7 @@ const fmt = (d: Date) =>
     .post-nav .t { font-size: 16px; }
   }
   .post :global(p.rosette + h4 + ul) { display: flow-root; }
+  .post :global(.prose[data-emphasis='indent'] mark) { display: block; margin-left: 40px; padding: 0; background: none; font-weight: 650; }
   .post :global(.prose h5) { font-size: 18px; line-height: 1.25; font-weight: 600; margin: 32px 0 10px; }
   .post.narrow { max-width: 72ch; margin-inline: auto; }
   .post :global(.prose img) { border-radius: 22px; margin: 0 auto 20px; width: 100%; }

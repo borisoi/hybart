@@ -5,6 +5,7 @@ slug: too-much-money-for-the-arts
 excerpt: "The less an organization depends on charity, the more it gets relative to its need."
 unlisted: true
 mediaAnchor: near
+emphasis: indent
 ---
 
 ### **Learnings from ten years of arts funding in Cincinnati**

@@ -12,6 +12,7 @@ const blog = defineCollection({
     excerpt: z.string().optional(),
     unlisted: z.boolean().default(false), // reachable by URL only: off the blog index, sitemap, prev/next and search engines
     mediaAnchor: z.enum(['passage', 'near']).default('passage'), // 'near' puts margin media beside the paragraph just before it (charts)
+    emphasis: z.enum(['underline', 'indent']).default('underline'), // how <mark> looks: pen underline, or indented bold (for whole-paragraph marks)
   }),
 });
 
