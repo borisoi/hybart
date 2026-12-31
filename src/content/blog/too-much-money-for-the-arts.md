@@ -20,7 +20,7 @@ emphasis: large
   - These organizations received cumulatively 1.8 times more than they need, or about $47M a year on average.
   - About 93% of the extra giving went to organizations who depend on charity the least.
   - Existing wealth predicts who gets the extra funding: the wealthiest third received about 74% of it and grew, while the other two thirds shrank.
-  - Funding that gives every organization without wealth a basic level of financial security takes raising only about $5M a year for ten years.
+  - Funding that gives every organization in the Cincinnati metro a basic level of financial security costs only $5M a year.
 
 ![Too Much Money for the Arts?](/images/d-rosette-new10.png)
 
