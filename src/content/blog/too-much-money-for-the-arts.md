@@ -10,7 +10,7 @@ emphasis: indent
 
 ### **Learnings from ten years of arts funding in Cincinnati**
 
-[Data](https://docs.google.com/spreadsheets/d/1ZgqMutGbIUkWA8P3vFNswPStHhgwqJb6/edit)
+[Data](https://docs.google.com/spreadsheets/d/1NlcaggwFkvlYJLfOMUITXUg9Mdhzgkrn/edit)
 
 ![Too Much Money for the Arts?](/images/d-rosette-new10.png)
 
@@ -246,4 +246,4 @@ Figures 4–6:
 
 #### AI Acknowledgement
 
-Data extraction from the 990 filings, computation, scenario modeling, and chart production were carried out with Claude AI (Anthropic), directed by me. Methods and interpretations are mine. Responsibility for errors is mine. All results can be verified and reproduced from [this datasheet](https://docs.google.com/spreadsheets/d/1ZgqMutGbIUkWA8P3vFNswPStHhgwqJb6/edit).
+Data extraction from the 990 filings, computation, scenario modeling, and chart production were carried out with Claude AI (Anthropic), directed by me. Methods and interpretations are mine. Responsibility for errors is mine. All results can be verified and reproduced from [this datasheet](https://docs.google.com/spreadsheets/d/1NlcaggwFkvlYJLfOMUITXUg9Mdhzgkrn/edit).
