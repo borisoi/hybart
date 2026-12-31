@@ -10,7 +10,7 @@ emphasis: large
 
 ### **Learnings from ten years of arts funding in Cincinnati**
 
-[Data](https://docs.google.com/spreadsheets/d/1NlcaggwFkvlYJLfOMUITXUg9Mdhzgkrn/edit)
+[Data](https://docs.google.com/spreadsheets/d/1i6IWJwLebiPwOOxkqRdZOSzf7b8MTvVu/edit)
 
 ![Too Much Money for the Arts?](/images/d-rosette-new10.png)
 
@@ -50,13 +50,13 @@ I used this process to evaluate ten years’ worth of tax filings, 2015–2024, 
 
 #### The Less You Need the More You Get
 
-The cumulative ten-year need of the 59 organizations is $601M. In the same period, the same organizations received a total of $1.1 billion in giving (9% of which are government grants).
+The cumulative ten-year need of the 59 organizations is $607M. In the same period, the same organizations received a total of $1.1 billion in giving (9% of which are government grants).
 
 <mark>By this measure, the arts ecosystem in the Cincinnati metro is overfunded at 1.8 times its need, by about $47M a year on average.</mark>
 
 So why are we, nonprofit execs and fundraisers, not happy? That’s because this overfunding is extremely unevenly distributed. Take a look at this chart (see the end of this post for the math):
 
-![Bar chart of giving received divided by need, for four groups of organizations sorted by need per dollar of activity. Under 25 cents: 3.5 times (11 organizations, need $26M, given $91M). 25 to 50 cents: 2.1 times (21 organizations, need $337M, given $714M). 50 to 75 cents: 1.1 times (17 organizations, need $193M, given $216M). Over 75 cents: 1.2 times (10 organizations, need $45M, given $53M).](/images/too-much-money-fig-1.png)
+![Bar chart of giving received divided by need, for four groups of organizations sorted by need per dollar of activity. Under 25 cents: 3.2 times (11 organizations, need $29M, given $91M). 25 to 50 cents: 2.1 times (20 organizations, need $335M, given $705M). 50 to 75 cents: 1.1 times (17 organizations, need $193M, given $216M). Over 75 cents: 1.2 times (11 organizations, need $50M, given $62M).](/images/too-much-money-fig-1.png)
 
 <small>Figure 1. Giving received relative to need, 2015–2024, by dependence on charity.</small>
 
@@ -66,8 +66,8 @@ My interpretation of Figure 1 is summarized in the title:
 
 <mark>the less an organization depends on charity, the more it gets relative to its need.</mark>
 
-- The 11 organizations whose work least depends on giving (under 25¢ per dollar) received 3.5 times their need as a group; the median among them received double its need.
-- The two most dependent groups, 27 organizations in all, received 1.1 and 1.2 times respectively.
+- The 11 organizations whose work least depends on giving (under 25¢ per dollar) received 3.2 times their need as a group; the median among them received double its need.
+- The two most dependent groups, 28 organizations in all, received 1.1 and 1.2 times respectively.
 
 I only analyzed organizations that survived the decade. If most of those that went out of business did so because they were funded below need, the actual disparity is higher.
 
@@ -77,21 +77,21 @@ I only analyzed organizations that survived the decade. If most of those that we
 
 The extra dollars had to end up somewhere on the balance sheet. The following two charts help us understand where.
 
-![Bar chart of budget change from 2015 to 2024 after inflation, for three groups sorted by net assets relative to budget entering 2015. Poorest third: down 10%, given $3M above need. Middle third: down 6%, given $119M above need. Wealthiest third: up 23%, given $349M above need.](/images/too-much-money-fig-2.png)
+![Bar chart of budget change from 2015 to 2024 after inflation, for three groups sorted by net assets relative to budget entering 2015. Poorest third: down 10%, given $3M above need. Middle third: down 6%, given $117M above need. Wealthiest third: up 23%, given $346M above need.](/images/too-much-money-fig-2.png)
 
 <small>Figure 2. Change in budgets after inflation, 2015–2024, sorted by wealth entering 2015.</small>
 
-![Bar chart of net assets gained after inflation, in years of the 2015 budget, median of each group. Poorest third: 0.14 years, $1M gained. Middle third: 0.37 years, $73M gained. Wealthiest third: 0.84 years, $192M gained.](/images/too-much-money-fig-3.png)
+![Bar chart of net assets gained after inflation, in years of the 2015 budget, median of each group. Poorest third: 0.11 years, $1M gained. Middle third: 0.36 years, $73M gained. Wealthiest third: 0.97 years, $192M gained.](/images/too-much-money-fig-3.png)
 
 <small>Figure 3. Net assets gained after inflation, 2015–2024, sorted by wealth entering 2015.</small>
 
 These are the same organizations, divided into three groups of 19, 20 and 20 sorted by their wealth entering 2015, measured as the ratio of their assets to annual budget. Figure 2 looks at what happened to the organizational budgets, Figure 3 - to their assets. Both combined show the organizations’ growth over the ten years.
 
-<mark>Organizations which entered the decade with the most assets relative to their size were given cumulatively $349M above their ten-year need.</mark>
+<mark>Organizations which entered the decade with the most assets relative to their size were given cumulatively $346M above their ten-year need.</mark>
 
-The median organization in this group increased its budget by 23% in real terms, and added the equivalent of about ten months of 2015 operation to its assets.
+The median organization in this group increased its budget by 23% in real terms, and added the equivalent of almost a year of 2015 operation to its assets.
 
-The middle third’s budgets declined about 6%, and their assets grew by the equivalent of about four and a half months. Organizations in the poorest third shrank their budgets by 10% and increased their assets by about seven weeks, all in real terms.
+The middle third’s budgets declined about 6%, and their assets grew by the equivalent of a little over four months. Organizations in the poorest third shrank their budgets by 10% and increased their assets by under six weeks, all in real terms.
 
 ![Too Much Money for the Arts?](/images/d-rosette-new5.png)
 
@@ -100,10 +100,12 @@ The middle third’s budgets declined about 6%, and their assets grew by the equ
 To summarize what we’ve learned so far:
 
 - Between 2015 and 2024, the arts in the Cincinnati metro were overfunded at 1.8 times their need, or by about $47M a year on average.
-- About 93% of this overfunding went to the 32 organizations that depend on charity the least.
-- The organizations that depend on charity the most received just enough to survive, 1.1 to 1.2 times their need. Giving to them rose 23% in dollars against 30% inflation, and their median budget shrank 10% in real terms.
-- <mark>The variable that predicts the overfunding distribution the best is existing wealth:</mark>
-- the third of organizations that entered the decade with the most assets relative to their size received about 74% of the “extra” giving, and are the only ones whose budget grew faster (and substantially so) than inflation.
+- About 93% of this overfunding went to the 31 organizations that depend on charity the least.
+- The organizations that depend on charity the most received just enough to survive, 1.1 to 1.2 times their need. Giving to them rose 25% in dollars against 30% inflation, and their median budget shrank 7% in real terms.
+
+<mark>The variable that predicts the overfunding distribution the best is existing wealth:</mark>
+
+The third of organizations that entered the decade with the most assets relative to their size received about 74% of the “extra” giving, and are the only ones whose budget grew faster (and substantially so) than inflation.
 
 Fundraising is unfair and inequitable, almost by definition.
 
@@ -179,33 +181,35 @@ What we know today as ArtsWave began with the Tafts offering $1M to endow the ar
 
 ##### What It Would Take
 
-To see whether this is financially feasible, I replayed the 2015-2024 decade as if our new foundation had started in 2015. Under the “need and security” rule above, 36 of the 59 organizations would have had full support, 7 partial support and 16 none (those 16 received 92% of the decade’s giving).
+To see whether this is financially feasible, I replayed the 2015-2024 decade as if our new foundation had started in 2015. Under the “need and security” rule above, 36 of the 59 organizations would have had full support, 8 partial support and 15 none (those 15 received 91% of the decade’s giving).
 
 <mark>At full scale, reached in the tenth year, grants and programs cost about $4M a year.</mark>
 
-This money covers the bad years of every supported organization, lets their budgets grow at least 1% a year after inflation, brings each one’s reserve up to at least three months of budget (a one-time $0.9M, paid over years six to ten), brings their workers to the benefits only the largest institutions can afford today, incubates new organizations and runs shared services. That is 9 cents of every dollar the region already gave above need.
+This money covers the bad years of every supported organization, lets their budgets grow at least 1% a year after inflation, raises each one’s reserve to at least three months of budget (a one-time $0.9M, paid over years six to ten), brings their workers to the benefits only the largest institutions can afford today, incubates new organizations and runs shared services. That is 9 cents of every dollar the region already gave above need.
 
-An endowment of $15M, together with many recurring contributions by small donors, carries the program permanently (Figure 4).
+An endowment of $19M, together with many recurring contributions by small donors, carries the program permanently (Figure 4).
 
-Building it takes ten years: 26,000 households giving $15 a month, major gifts rising from $0.3M to $1.6M a year, $13M over the ten years. After the tenth year it spends 5% of the endowment plus what donors give each year, and major gifts keep adding to the endowment.
+Real estate is a mission-driven business that runs beside the grants. The foundation buys properties, holds them in a land trust and rents them to organizations at affordable prices. Its yearly investment grows to $1M in the tenth year: half buys buildings, half renovates and runs them until they are let. After that, rent pays for each building’s running costs. The foundation owns $2.4M of property at the end of the tenth year. Since it provides affordable spaces as its core operation, it does not fund capital campaigns.
 
-![Two line charts covering 2015 to 2034. The endowment grows from zero to $15M in 2024 and about $37M in 2034. The annual budget, and the part of it granted out and spent on programs, rise through the same period.](/images/too-much-money-fig-4.png)
+Building this up takes ten years: 26,000 households giving $15 a month, major gifts rising from $0.4M to $3.1M a year, $22M over the ten years, of which $17M goes to the endowment and $5M into the real estate. After the tenth year the foundation spends 5% of the endowment plus what donors give each year, and major gifts keep adding to the endowment and the buildings.
 
-<small>Figure 4. The foundation’s endowment and annual budget, 2015–2034.</small>
+![Two line charts covering 2015 to 2034. Upper: the endowment grows from zero to $19M in 2024 and about $46M in 2034; property owned, at cost, reaches $2.4M in 2024 and about $7M in 2034. Lower: the annual budget reaches about $6M in 2024 and about $10M in 2034, most of it granted out and spent on programs.](/images/too-much-money-fig-4.png)
 
-Replayed on Figures 2 and 3, the decade would have looked like this (Figures 5 and 6).
+<small>Figure 4. The foundation’s endowment, property and annual budget, 2015–2034.</small>
 
-The wealthiest third stays ahead. The other two thirds grow where they had shrunk, and every supported organization holds a reserve of at least three months.
+Replayed on Figures 2 and 3, the decade would have looked like this (Figures 5 and 6). The wealthiest third stays ahead. The other two thirds grow where they had shrunk, and every supported organization holds a reserve of at least three months.
 
-![Figure 2 with a second bar for each group showing a minimum growth of 1% a year. Poorest third: from down 10% to up 8%. Middle third: from down 6% to up 8%. Wealthiest third: unchanged at up 23%.](/images/too-much-money-fig-5.png)
+![Figure 2 with a second bar for each group showing a minimum growth of 1% a year, with the number of organizations lifted and what the foundation pays. Poorest third: from down 10% to up 8% (13 of 19 lifted, $0.7M a year). Middle third: from down 6% to up 8% (8 of 20 lifted, $0.6M a year). Wealthiest third: unchanged at up 23% (3 of 20 lifted, $0.3M a year).](/images/too-much-money-fig-5.png)
 
 <small>Figure 5. Figure 2 replayed with a minimum growth of 1% a year.</small>
 
-![Figure 3 with a second bar for each group showing a minimum reserve of three months. Poorest third: from 0.14 to 0.27 years. Middle third: from 0.37 to 0.39. Wealthiest third: from 0.84 to 0.97.](/images/too-much-money-fig-6.png)
+![Figure 3 with a second bar for each group showing a minimum reserve of three months. Poorest third: from 0.11 to 0.27 years (10 of 19 topped up, $0.5M in all). Middle third: from 0.36 to 0.47 (3 of 20, $0.3M). Wealthiest third: unchanged at 0.97 (2 of 20, $0.1M).](/images/too-much-money-fig-6.png)
 
 <small>Figure 6. Figure 3 replayed with a minimum reserve of three months.</small>
 
-<mark>These are just sketch numbers, but the order of magnitude is what matters. The region already gives $47M a year above what its arts organizations need to survive, allowing only a handful of organizations to thrive. Allowing everyone else to thrive too would have only taken about $4M a year for ten years.</mark>
+These are just sketch numbers, but the order of magnitude is what matters. The region already gives $47M a year above what its arts organizations need to survive, allowing only a handful of organizations to thrive.
+
+<mark>Allowing everyone else to thrive too would have only taken raising about $5M a year for ten years.</mark>
 
 ![Too Much Money for the Arts?](/images/d-rosette-new8.png)
 
@@ -227,8 +231,9 @@ Figures 2–3:
 Figures 4–6:
 
 - support: full below one year of budget in reserves and endowment, none above three years; full below $1M a year from own donors, none above $2M
-- program: deficits covered up to 25% of budget; budgets grow at least 1% a year after inflation; reserves of at least three months; benefits at 14.9% of payroll; incubation $0.8M and shared services $0.3M a year
+- organizations’ budgets grow at least 1% a year after inflation; reserves of at least three months; benefits at 13% of payroll; incubation $0.8M and shared services $0.3M a year
 - endowment = (program ÷ 0.75 − small-donor income) ÷ 5% + two worst deficit years
+- property: investment rising to $1M a year by year ten, half to buy buildings and half to renovate and run them until they are let; paid from major gifts; rent covers running costs after that
 - assumptions: 7% return, 5% payout; 26,000 donors at $180 a year; overhead 40% of budget, falling to 25% after 10 years
 
 ![Too Much Money for the Arts?](/images/d-rosette-new9.png)
@@ -243,6 +248,6 @@ Figures 4–6:
 
 ![Too Much Money for the Arts?](/images/d-rosette-new10.png)
 
-#### AI Acknowledgement
+#### Acknowledgments
 
-Data extraction from the 990 filings, computation, scenario modeling, and chart production were carried out with Claude AI (Anthropic), directed by me. Methods and interpretations are mine. Responsibility for errors is mine. All results can be verified and reproduced from [this datasheet](https://docs.google.com/spreadsheets/d/1NlcaggwFkvlYJLfOMUITXUg9Mdhzgkrn/edit).
+Data extraction from the 990 filings, computation, scenario modeling, and chart production were carried out with Claude AI (Anthropic), directed by me. Methods and interpretations are mine. Responsibility for errors is mine. The source data is in [this datasheet](https://docs.google.com/spreadsheets/d/1i6IWJwLebiPwOOxkqRdZOSzf7b8MTvVu/edit). Source: IRS Forms 990, 990-EZ and 990-PF, obtained through [ProPublica’s Nonprofit Explorer](https://projects.propublica.org/nonprofits/) and the [GivingTuesday 990 Data Lake](https://990data.givingtuesday.org/), July to December 2026.
