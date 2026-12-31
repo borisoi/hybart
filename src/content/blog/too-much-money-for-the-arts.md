@@ -2,6 +2,8 @@
 title: "Too Much Money for the Arts?"
 date: 2026-12-31
 slug: too-much-money-for-the-arts
+cover: /images/too-much-money-cover.png
+thumb: /images/too-much-money-thumb.png
 excerpt: "The less an organization depends on charity, the more it gets relative to its need."
 unlisted: true
 mediaAnchor: near

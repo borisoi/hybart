@@ -9,6 +9,7 @@ const blog = defineCollection({
     slug: z.string().optional(),
     oldSlug: z.string().optional(),
     cover: z.string().optional(),
+    thumb: z.string().optional(), // blog index tile, when it should differ from the cover (which is the social share image)
     excerpt: z.string().optional(),
     unlisted: z.boolean().default(false), // reachable by URL only: off the blog index, sitemap, prev/next and search engines
     mediaAnchor: z.enum(['passage', 'near']).default('passage'), // 'near' puts margin media beside the paragraph just before it (charts)
