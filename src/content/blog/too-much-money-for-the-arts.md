@@ -10,6 +10,8 @@ mediaAnchor: near
 emphasis: large
 ---
 
+![Line chart of the median change in annual budgets after inflation, 2015 to 2024. The wealthiest third: up 23%. The rest: down 8%.](/images/too-much-money-cover.png)
+
 ### **Learnings from ten years of arts funding in Cincinnati**
 
 - #### Summary
