@@ -11,16 +11,18 @@ emphasis: large
 
 ![Line chart of the median change in annual budgets after inflation, 2015 to 2024. The wealthiest third: up 23%. The rest: down 8%.](/images/too-much-money-cover.png)
 
+<small>Median change in annual budgets after inflation. “The Rest” combines the poorest and middle thirds in Figure 2.</small>
+
 ### **Learnings from ten years of arts funding in Cincinnati**
 
 - #### Summary
 
   - I propose to calculate “need” as the charitable giving a nonprofit organization requires to function.
   - I then compare that need with the 10-year charitable giving to 59 arts nonprofits in the Cincinnati metro, and conclude that:
-  - These organizations received cumulatively 1.8 times more than they need, or about $47M a year on average.
+  - These organizations received cumulatively 1.8 times what they need, an excess of about $47M a year on average.
   - About 93% of the extra giving went to organizations who depend on charity the least.
-  - Existing wealth predicts who gets the extra funding: the wealthiest third received about 74% of it and grew, while the other two thirds shrank.
-  - Funding that gives every organization in the Cincinnati metro a basic level of financial security costs only $5M a year.
+  - Existing wealth predicts who gets the extra funding: the wealthiest third received about 74% of it and grew, while the other two thirds shrank after inflation.
+  - Giving all 59 organizations a basic level of financial security would take raising only about $5M a year for ten years.
 
 ![Too Much Money for the Arts?](/images/d-rosette-new10.png)
 
@@ -38,7 +40,7 @@ If, as my intuition suggests, they don’t, is there a way to measure that need 
 
 And so I went down the rabbit hole of asking: how much money does the arts ecosystem in Cincinnati need at any given time, and how does that compare to the dollars it actually receives from philanthropy? The very unexpected answer I found at the bottom of it is: the arts ecosystem in town is substantially overfunded.
 
-This conclusion may well seem nonsensical to most nonprofit executives and fundraising professionals, but bear with me here.
+This conclusion may make no sense to most nonprofit executives and fundraising professionals, but bear with me here.
 
 ![Too Much Money for the Arts?](/images/d-rosette-new-2.png)
 
