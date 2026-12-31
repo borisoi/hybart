@@ -11,8 +11,6 @@ mediaAnchor: near
 
 [Data](https://docs.google.com/spreadsheets/d/1A8VnEdQ75zi9FUATIjdvrjH2qdfvbhqK/edit)
 
-13 minute read
-
 ![Too Much Money for the Arts?](/images/d-rosette-new10.png)
 
 #### Introduction
