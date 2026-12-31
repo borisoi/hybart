@@ -76,6 +76,7 @@ const fmt = (d: Date) =>
   .post :global(p.rosette + h4 + ul) { display: flow-root; }
   .post :global(p.rosette + h4 + p + ul) { clear: left; }
   .post :global(.prose[data-emphasis='large'] mark) { display: block; margin: 28px 0; padding: 0; background: none; font-size: 20px; line-height: 1.4; letter-spacing: -0.01em; }
+  @media (min-width: 641px) { .post :global(.prose[data-emphasis='large'] mark) { margin-left: 40px; } }
   .post :global(.prose[data-emphasis='large'] li mark) { margin: 0; }
   .post :global(.prose h5) { font-size: 18px; line-height: 1.25; font-weight: 600; margin: 32px 0 10px; }
   .post.narrow { max-width: 72ch; margin-inline: auto; }
