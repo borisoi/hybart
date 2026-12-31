@@ -38,7 +38,7 @@ If, as my intuition suggests, they don’t, is there a way to measure that need 
 
 And so I went down the rabbit hole of asking: how much money does the arts ecosystem in Cincinnati need at any given time, and how does that compare to the dollars it actually receives from philanthropy? The very unexpected answer I found at the bottom of it is: the arts ecosystem in town is substantially overfunded.
 
-This conclusion may well seem nonsensical to most nonprofit executives and fundraising professionals, but it is nevertheless true.
+This conclusion may well seem nonsensical to most nonprofit executives and fundraising professionals, but bear with me here.
 
 ![Too Much Money for the Arts?](/images/d-rosette-new-2.png)
 
