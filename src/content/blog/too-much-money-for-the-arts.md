@@ -99,25 +99,22 @@ The extra dollars had to end up somewhere on the balance sheet. The following tw
 
 These are the same organizations, divided into three groups of 19, 20 and 20 sorted by their wealth entering 2015, measured as the ratio of their assets to annual budget. Figure 2 looks at what happened to the organizational budgets, Figure 3 - to their assets. Both combined show the organizations’ growth over the ten years.
 
-<mark>Organizations which entered the decade with the most assets relative to their size were given cumulatively $346M above their ten-year need.</mark>
+<mark>Organizations which entered the decade with the most assets relative to their size were given cumulatively $346M above their ten-year need, about 74% of all the extra giving.</mark>
 
 The median organization in this group increased its budget by 23% in real terms, and added the equivalent of almost a year of 2015 operation to its assets.
 
 The middle third’s budgets declined about 6%, and their assets grew by the equivalent of a little over four months. Organizations in the poorest third shrank their budgets by 10% and increased their assets by under six weeks, all in real terms.
 
+To summarize what we’ve learned so far:
+
+- About 93% of the overfunding went to the 31 organizations that depend on charity the least.
+- The 28 organizations that depend on charity the most received just enough to survive. Giving to them rose 25% in dollars against 30% inflation, and their median budget shrank 7% in real terms.
+
+<mark>The variable that predicts the overfunding distribution the best is existing wealth.</mark>
+
 ![Too Much Money for the Arts?](/images/d-rosette-new5.png)
 
 #### What Now?
-
-To summarize what we’ve learned so far:
-
-- Between 2015 and 2024, the arts in the Cincinnati metro were overfunded at 1.8 times their need, or by about $47M a year on average.
-- About 93% of this overfunding went to the 31 organizations that depend on charity the least.
-- The organizations that depend on charity the most received just enough to survive, 1.1 to 1.2 times their need. Giving to them rose 25% in dollars against 30% inflation, and their median budget shrank 7% in real terms.
-
-<mark>The variable that predicts the overfunding distribution the best is existing wealth:</mark>
-
-The third of organizations that entered the decade with the most assets relative to their size received about 74% of the “extra” giving, and are the only ones whose budget grew faster (and substantially so) than inflation.
 
 Fundraising is unfair and inequitable, almost by definition.
 
