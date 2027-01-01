@@ -152,7 +152,7 @@ What it does not cover is what organizations need to stay secure and evolve: tha
 
 <mark>Our new philanthropic structure needs to help organizations that lack wealth build it.</mark>
 
-The level of support should take into account what an organization objectively needs, what it already receives, and what it holds in reserves and endowment. For example, organizations holding less than one year of budget in reserves and endowment receive full support, declining thereafter and stopping at three years. Support also declines for organizations whose own donors already give them substantially, for example more than $1M a year, stopping at $2M.
+The level of support should take into account what an organization objectively needs, what it already receives, and what it holds in reserves and endowment. In the model below, an organization qualifies for full support if it holds less than one year of budget in reserves and endowment, and its own donors give it less than $1M a year. Above either line support declines, and it stops at three years of budget or $2M a year.
 
 Security can take many forms. Traditionally this means accumulated organizational wealth. The new structure can explore other models that provide collective security to the whole scene. This can be a shared endowment and emergency reserves, collective-use real estate, shared benefits for workers, shared revenue and fundraising supporting the scene as a whole, and others. The goal is to create a guarantee that a bad year or a rent increase does not close an organization.
 
@@ -194,7 +194,7 @@ To see whether this is financially feasible, I replayed the 2015-2024 decade as 
 
 <mark>At full scale, reached in the tenth year, grants and programs cost about $4M a year.</mark>
 
-This money covers the bad years of every supported organization, lets their budgets grow at least 1% a year after inflation, raises each one’s reserve to at least three months of budget (a one-time $0.9M, paid over years six to ten), brings their workers to the benefits only the largest institutions can afford today, incubates new organizations and runs shared services. All this for just 9 cents of every dollar the region already gave above need.
+This money covers the bad years of every supported organization, lets their budgets grow at least 1% a year after inflation, raises the reserve of any supported organization that has less than three months of budget to that level (a one-time $0.9M, paid over years six to ten), brings their workers to the benefits only the largest institutions can afford today, incubates new organizations and runs shared services. All this for just 9 cents of every dollar the region already gave above need.
 
 An endowment of $19M, together with many recurring contributions by small donors, carries the program permanently (Figure 4).
 
