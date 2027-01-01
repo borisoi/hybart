@@ -218,7 +218,7 @@ Replayed on Figures 2 and 3, the decade would have looked like this (Figures 5 a
 
 These are just sketch numbers, but the order of magnitude is what matters. The region already gives $47M a year above what its arts organizations need to survive, allowing only a handful of organizations to thrive.
 
-<mark>Allowing everyone else to thrive too would have only taken raising about $5M a year for ten years.</mark>
+<mark>Allowing everyone else to thrive too would have only taken about $5M a year.</mark>
 
 ![Too Much Money for the Arts?](/images/d-rosette-new8.png)
 
