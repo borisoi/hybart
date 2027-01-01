@@ -85,7 +85,7 @@ I only analyzed organizations that survived the decade. If most of those that we
 
 ![Too Much Money for the Arts?](/images/d-rosette-new4.png)
 
-#### What Did the Extra Money Do?
+#### Where Did the Extra Money Go?
 
 The extra dollars had to end up somewhere on the balance sheet. The following two charts help us understand where.
 
