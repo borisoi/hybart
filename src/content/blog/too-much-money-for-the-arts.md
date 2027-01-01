@@ -194,7 +194,7 @@ To see whether this is financially feasible, I replayed the 2015-2024 decade as 
 
 <mark>At full scale, reached in the tenth year, grants and programs cost about $4M a year.</mark>
 
-This money covers the bad years of every supported organization, lets their budgets grow at least 1% a year after inflation, raises each one’s reserve to at least three months of budget (a one-time $0.9M, paid over years six to ten), brings their workers to the benefits only the largest institutions can afford today, incubates new organizations and runs shared services. That is 9 cents of every dollar the region already gave above need.
+This money covers the bad years of every supported organization, lets their budgets grow at least 1% a year after inflation, raises each one’s reserve to at least three months of budget (a one-time $0.9M, paid over years six to ten), brings their workers to the benefits only the largest institutions can afford today, incubates new organizations and runs shared services. All this for just 9 cents of every dollar the region already gave above need.
 
 An endowment of $19M, together with many recurring contributions by small donors, carries the program permanently (Figure 4).
 
