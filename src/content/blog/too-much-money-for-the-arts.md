@@ -105,7 +105,7 @@ The median organization in this group increased its budget by 23% in real terms,
 
 The middle third’s budgets declined about 6%, and their assets grew by the equivalent of a little over four months. Organizations in the poorest third shrank their budgets by 10% and increased their assets by under six weeks, all in real terms.
 
-To summarize what we’ve learned so far:
+Also:
 
 - About 93% of the overfunding went to the 31 organizations that depend on charity the least.
 - The 28 organizations that depend on charity the most received just enough to survive. Giving to them rose 25% in dollars against 30% inflation, and their median budget shrank 7% in real terms.
