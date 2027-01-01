@@ -22,7 +22,7 @@ emphasis: large
   - These organizations received cumulatively 1.8 times what they need, an excess of about $47M a year on average.
   - About 93% of the extra giving went to organizations who depend on charity the least.
   - Existing wealth predicts who gets the extra funding: the wealthiest third received about 74% of it and grew, while the other two thirds shrank after inflation.
-  - Giving all 59 organizations a basic level of financial security would take raising only about $5M a year for ten years.
+  - Giving all 59 organizations a basic level of financial security would take only about $5M a year.
 
 ![Too Much Money for the Arts?](/images/d-rosette-new10.png)
 
@@ -30,7 +30,7 @@ emphasis: large
 
 I am the executive director of Wave Pool, a small 12-year-old arts nonprofit in Cincinnati, OH, USA. Like most small nonprofits without a wealthy benefactor, Wave Pool depends entirely on its ability to raise money, which keeps fundraising on my mind quite literally 24/7.
 
-A few months ago I had a conversation with a funder about a program to support equipment purchases by arts organizations. The funder suggested that the size of the organization should not play a role in determining the grant budget, only the project size should. I disagreed, and gave this example.
+A few months ago I had a conversation with a funder about a program to support equipment purchases by arts organizations. The funder suggested that the size of the organization should not matter in determining the grant budget, only the project size should. I disagreed, and gave this example.
 
 Imagine two organizations requesting $10,000 to buy gallery equipment: one is a large museum with an operating budget of $30M, and the other is a small nonprofit with a budget of $300,000. Both need the equipment for their upcoming exhibition and consider the grant critical for their project. However, the impacts of failing to receive the grant will be vastly different. The bigger organization is likely to have resources at its disposal to fundraise elsewhere, redirect funds, or change exhibition plans. The smaller one may have to cancel the project, be plunged into deficit, or even go out of business altogether.
 
