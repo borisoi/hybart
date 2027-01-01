@@ -4,7 +4,7 @@ Static site for Hybrid Arts. Built with Astro, hosted on Netlify, source on GitH
 
 ## How this site is maintained
 
-Claude does the file work and pushes changes to GitHub; Netlify republishes the live site automatically about a minute after each push. Boris requests changes in chat, reviews the result, and handles the web accounts (Netlify, Buttondown, GoDaddy).
+Claude does the file work and pushes changes to GitHub; each push makes a preview at https://preview--hyb-art.netlify.app. The live site is published separately, when Boris says so (each live publish costs 15 Netlify credits). Boris requests changes in chat, reviews the result, and handles the web accounts (Netlify, Buttondown, GoDaddy).
 
 To publish or change anything: tell Claude. To write a blog post: send Claude the text (or a draft); it becomes a markdown file in `src/content/blog/`.
 

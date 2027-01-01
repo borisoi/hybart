@@ -1,12 +1,26 @@
+# Every push to main makes a PREVIEW only: https://preview--hyb-art.netlify.app
+# The live site (hyb.art) changes only when this workflow is run by hand with target = live:
+#   gh workflow run deploy.yml --repo borisoi/hybart --ref main -f target=live
+# Reason: Netlify charges 15 credits for every live deploy, prebuilt or not. Previews use none.
 name: Build and deploy to Netlify
+run-name: "${{ inputs.target == 'live' && 'LIVE' || 'Preview' }}: ${{ github.event.head_commit.message || github.ref_name }}"
 on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      target:
+        description: "preview = test link, no credits. live = publish to hyb.art, 15 credits."
+        type: choice
+        options: [preview, live]
+        default: preview
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    env:
+      NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+      NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -15,8 +29,9 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - name: Deploy prebuilt site to Netlify (no build credits)
+      - name: Preview deploy (no credits)
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.target == 'live') }}
+        run: npx --yes netlify-cli@latest deploy --no-build --dir=dist --alias=preview
+      - name: Live deploy to hyb.art (15 credits)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.target == 'live' }}
         run: npx --yes netlify-cli@latest deploy --prod --no-build --dir=dist
-        env:
-          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
-          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
