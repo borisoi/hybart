@@ -148,9 +148,9 @@ New philanthropy that values such progress should take a page from legacy philan
 
 On average, giving in Cincinnati already covers what most organizations need to stay open.
 
-<mark>What it does not cover is what organizations need to stay secure and evolve: that ability comes with wealth.</mark>
+What it does not cover is what organizations need to stay secure and evolve: that ability comes with wealth.
 
-Our new philanthropic structure needs to help organizations that lack wealth build it.
+<mark>Our new philanthropic structure needs to help organizations that lack wealth build it.</mark>
 
 The level of support should take into account what an organization objectively needs, what it already receives, and what it holds in reserves and endowment. For example, organizations holding less than one year of budget in reserves and endowment receive full support, declining thereafter and stopping at three years. Support also declines for organizations whose own donors already give them substantially, for example more than $1M a year, stopping at $2M.
 
