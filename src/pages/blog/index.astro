@@ -12,7 +12,7 @@ const fmt = (d: Date) =>
     {posts.map((p) => (
       <article>
         <a class="b-tile" href={`/blog/${p.id}`}>
-          <div class="ph" style={`background-image:url('${p.data.thumb ?? p.data.cover}')`}></div>
+          <img class="ph" src={p.data.thumb ?? p.data.cover} alt="" sizes="(max-width: 600px) 100vw, (max-width: 1100px) 50vw, 34vw" />
           <span>{p.data.title}</span>
         </a>
         <p class="b-meta">{fmt(p.data.date)}</p>
@@ -28,7 +28,7 @@ const fmt = (d: Date) =>
     position: relative; display: flex; align-items: flex-end;
     aspect-ratio: 4 / 3; overflow: hidden; border-radius: 22px; text-decoration: none;
   }
-  .b-tile .ph { position: absolute; inset: 0; background-size: cover; background-position: center; transition: transform .3s ease; }
+  .b-tile .ph { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; transition: transform .3s ease; }
   .b-tile:hover .ph { transform: scale(1.04); }
   .b-tile::after { content: ''; position: absolute; inset: 0; border-radius: 22px;
     background: linear-gradient(to top, rgba(0,0,0,.6), rgba(0,0,0,0) 50%); }

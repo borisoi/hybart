@@ -46,7 +46,7 @@ const allTags = [...new Set(info.flatMap((i) => i.tags))].sort((a, b) => a.local
   <div class="art-grid" id="art-grid">
     {info.map((it) => (
       <a href={it.href} data-year={it.year} data-tags={it.tags.join('|')}>
-        <div class="ph" style={`background-image:url('${it.cover}')`}></div>
+        <img class="ph" src={it.cover} alt="" sizes="(max-width: 540px) 100vw, (max-width: 860px) 50vw, (max-width: 1200px) 34vw, 25vw" />
         <span>{it.title} ({it.yearLabel})</span>
       </a>
     ))}
@@ -70,7 +70,7 @@ const allTags = [...new Set(info.flatMap((i) => i.tags))].sort((a, b) => a.local
     aspect-ratio: 4 / 3; overflow: hidden; border-radius: 22px; text-decoration: none;
   }
   .art-grid a[hidden] { display: none; }
-  .art-grid .ph { position: absolute; inset: 0; background-size: cover; background-position: center; transition: transform .3s ease; }
+  .art-grid .ph { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; transition: transform .3s ease; }
   .art-grid a:hover .ph { transform: scale(1.04); }
   .art-grid a::after { content: ''; position: absolute; inset: 0; border-radius: 22px;
     background: linear-gradient(to top, rgba(0,0,0,.55), rgba(0,0,0,0) 45%); }

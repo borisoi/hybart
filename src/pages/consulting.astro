@@ -16,7 +16,7 @@ const testimonials = (await getCollection('testimonials')).sort(
     <div class="t-grid">
       {testimonials.map((t) => (
         <a href={`/consulting/${t.id}`}>
-          <div class="ph" style={`background-image:url('${t.data.image}')${t.data.focus ? `; background-position: ${t.data.focus}` : ''}`}></div>
+          <img class="ph" src={t.data.image} alt="" style={t.data.focus ? `object-position: ${t.data.focus}` : undefined} sizes="(max-width: 560px) 100vw, (max-width: 980px) 50vw, 31vw" />
           <span>{t.data.title}<em>{t.data.person}</em></span>
         </a>
       ))}
@@ -33,7 +33,7 @@ const testimonials = (await getCollection('testimonials')).sort(
     position: relative; display: flex; align-items: flex-end;
     aspect-ratio: 4 / 3; overflow: hidden; border-radius: 22px; text-decoration: none;
   }
-  .t-grid .ph { position: absolute; inset: 0; background-size: cover; background-position: center 22%; transition: transform .3s ease; }
+  .t-grid .ph { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 22%; transition: transform .3s ease; }
   .t-grid a:hover .ph { transform: scale(1.04); }
   .t-grid a::after { content: ''; position: absolute; inset: 0; border-radius: 22px;
     background: linear-gradient(to top, rgba(0,0,0,.6), rgba(0,0,0,0) 50%); }

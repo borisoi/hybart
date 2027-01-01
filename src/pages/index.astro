@@ -65,7 +65,7 @@ const doors = [
 
   <main class="tiles">
     {doors.map((d) => (
-      <a href={d.href} style={`--door:${d.c}; --ph:url('${d.img}')${d.imgM ? `; --ph-m:url('${d.imgM}')` : ''}`}>
+      <a href={d.href} style={`--door:${d.c}; --ph:url('${d.img}'); --ph-m:url('${d.imgM ?? d.img}')`}>
         <div class="ph"></div>
         <span>{d.label}</span>
       </a>

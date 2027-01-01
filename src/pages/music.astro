@@ -20,13 +20,13 @@ const extras = [
   <div class="music-grid">
     {info.map(({ p, yearLabel }) => (
       <a href={`/music/${p.id}`}>
-        <div class="ph" style={`background-image:url('${p.data.cover}')`}></div>
+        <img class="ph" src={p.data.cover} alt="" sizes="(max-width: 540px) 100vw, (max-width: 860px) 50vw, (max-width: 1200px) 34vw, 25vw" />
         <span>{p.data.shortTitle ?? p.data.title} ({yearLabel})</span>
       </a>
     ))}
     {extras.map((e) => (
       <a href={e.href}>
-        <div class="ph" style={`background-image:url('${e.cover}')`}></div>
+        <img class="ph" src={e.cover} alt="" sizes="(max-width: 540px) 100vw, (max-width: 860px) 50vw, (max-width: 1200px) 34vw, 25vw" />
         <span>{e.title} ({e.yearLabel})</span>
       </a>
     ))}
@@ -39,7 +39,7 @@ const extras = [
     position: relative; display: flex; align-items: flex-end;
     aspect-ratio: 4 / 3; overflow: hidden; border-radius: 22px; text-decoration: none;
   }
-  .music-grid .ph { position: absolute; inset: 0; background-size: cover; background-position: center; transition: transform .3s ease; }
+  .music-grid .ph { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; transition: transform .3s ease; }
   .music-grid a:hover .ph { transform: scale(1.04); }
   .music-grid a::after { content: ''; position: absolute; inset: 0; border-radius: 22px;
     background: linear-gradient(to top, rgba(0,0,0,.55), rgba(0,0,0,0) 45%); }

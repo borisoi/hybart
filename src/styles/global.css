@@ -91,6 +91,8 @@ u { text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-
 p, li { max-width: 68ch; }
 hr { border: none; border-top: 1px solid var(--rule); margin: 40px 0; }
 img { max-width: 100%; height: auto; display: block; }
+/* --w and --ar (original width, aspect ratio) are set at build time by src/build/optimize-images.mjs */
+.gal-frame img { --fit: min(var(--w), calc(75vh * var(--ar))); }
 blockquote { margin: 28px 0; padding-left: 18px; border-left: 3px solid var(--accent, var(--c-art)); font-size: 1.05em; }
 
 /* prose container for markdown-rendered content */
@@ -102,7 +104,7 @@ blockquote { margin: 28px 0; padding-left: 18px; border-left: 3px solid var(--ac
 /* image gallery (built client-side from consecutive images) */
 .gal { margin: 28px 0; max-width: 68ch; }
 .gal-frame { max-height: 75vh; border-radius: 22px; overflow: hidden; background: var(--bg); width: fit-content; max-width: 100%; margin-inline: auto; display: flex; align-items: center; justify-content: center; }
-.gal-frame img { width: auto; height: auto; max-width: 100%; max-height: 75vh; object-fit: contain; margin: 0; display: none; border-radius: 22px; }
+.gal-frame img { width: var(--fit, auto); height: auto; max-width: 100%; max-height: 75vh; object-fit: contain; margin: 0; display: none; border-radius: 22px; }
 .gal-frame img.on { display: block; }
 .gal-nav { display: flex; align-items: center; justify-content: center; gap: 16px; margin-top: 10px; }
 .gal-nav button {

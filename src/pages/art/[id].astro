@@ -105,7 +105,7 @@ const description = metaDesc(p.body, `${p.data.title} — a project by Boris Oic
   /* CENTER: a single image / gallery / video in one centered column */
   .art-project.narrow { max-width: 72ch; margin-inline: auto; }
   .art-project.narrow :global(.prose img) { width: 100%; margin: 28px auto; }
-  .art-project.narrow :global(.gal-frame img) { width: auto; max-width: 100%; }
+  .art-project.narrow :global(.gal-frame img) { width: var(--fit, auto); max-width: 100%; }
   .art-project.narrow :global(.prose iframe) { margin-inline: auto; }
 
   /* COLS: per-section rows, each title lined up with its media */
@@ -115,7 +115,7 @@ const description = metaDesc(p.body, `${p.data.title} — a project by Boris Oic
   .art-project :global(.col-media p),
   .art-project :global(.col-media iframe),
   .art-project :global(.col-media img) { max-width: none; width: 100%; }
-  .art-project :global(.col-media .gal-frame img) { width: auto; max-width: 100%; }
+  .art-project :global(.col-media .gal-frame img) { width: var(--fit, auto); max-width: 100%; }
   .art-project :global(.col-media > :first-child),
   .art-project :global(.col-text > :first-child) { margin-top: 0; }
   .art-project :global(.col-media > :first-child img) { margin-top: 0; }
@@ -139,7 +139,7 @@ const description = metaDesc(p.body, `${p.data.title} — a project by Boris Oic
   .art-project.essay :global(.rmedia iframe) { max-width: none; }
   .art-project.essay :global(.rmedia p.cap) { margin: -8px 4px 24px; color: var(--muted); font-size: 14px; }
   .art-project.essay :global(.prose .gal) { max-width: none; margin: 0 0 20px; }
-  .art-project.essay :global(.rmedia p:not(.cap) img) { max-height: 68vh; width: auto; max-width: 100%; }
+  .art-project.essay :global(.rmedia p:not(.cap) img) { max-height: 68vh; --fit: min(var(--w), calc(68vh * var(--ar))); width: var(--fit, auto); max-width: 100%; }
   .art-project.essay :global(p.pull) {
     font-size: clamp(18px, 1.6vw, 20px); line-height: 1.4; letter-spacing: -0.01em;
     margin: 34px 0; max-width: 36ch; color: var(--c-pull);
@@ -381,7 +381,7 @@ const description = metaDesc(p.body, `${p.data.title} — a project by Boris Oic
       let lbIdx = 0;
       const lbShow = (i) => {
         lbIdx = (i + zoomables.length) % zoomables.length;
-        boxImg.src = zoomables[lbIdx].src;
+        boxImg.src = zoomables[lbIdx].dataset.full || zoomables[lbIdx].src;
       };
       const close = () => { box.hidden = true; document.body.style.overflow = ''; };
       box.addEventListener('click', close);

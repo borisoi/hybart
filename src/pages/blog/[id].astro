@@ -70,7 +70,7 @@ const fmt = (d: Date) =>
 
 <style>
   .lead { margin: 28px auto 0; text-align: center; }
-  .lead :global(img) { width: auto; max-width: min(100%, 960px); max-height: 64vh; margin: 0 auto; border-radius: 22px; }
+  .lead :global(img) { --fit: min(var(--w), calc(64vh * var(--ar))); width: var(--fit, auto); max-width: min(100%, 960px); max-height: 64vh; margin: 0 auto; border-radius: 22px; }
   .lead figcaption { max-width: 72ch; margin: 12px auto 0; color: var(--muted); line-height: 1.45; }
   .post .meta { color: var(--muted); font-size: 14px; margin: 48px 0 0; }
   .post h1 { margin-top: 8px; max-width: 26ch; }
@@ -114,7 +114,7 @@ const fmt = (d: Date) =>
   .post :global(.rmedia p.cap) { margin: -8px 4px 24px; }
   .post :global(.prose .gal) { max-width: none; margin: 0 0 20px; }
   .post :global(.rmedia .gal + p.cap) { margin-top: -2px; }
-  .post :global(.rmedia p:not(.cap) img) { max-height: 68vh; width: auto; max-width: 100%; }
+  .post :global(.rmedia p:not(.cap) img) { max-height: 68vh; --fit: min(var(--w), calc(68vh * var(--ar))); width: var(--fit, auto); max-width: 100%; }
   .post :global(p.pull) {
     font-size: clamp(18px, 1.6vw, 20px);
     line-height: 1.4;
@@ -368,7 +368,7 @@ const fmt = (d: Date) =>
       let lbIdx = 0;
       const lbShow = (i) => {
         lbIdx = (i + zoomables.length) % zoomables.length;
-        boxImg.src = zoomables[lbIdx].src;
+        boxImg.src = zoomables[lbIdx].dataset.full || zoomables[lbIdx].src;
       };
       const close = () => { box.hidden = true; document.body.style.overflow = ''; };
       box.addEventListener('click', close);

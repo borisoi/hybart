@@ -171,7 +171,7 @@ const description = metaDesc(p.body, `${p.data.title} — music by Boris Oicherm
     let lbIdx = 0;
     const lbShow = (i) => {
       lbIdx = (i + zoomables.length) % zoomables.length;
-      boxImg.src = zoomables[lbIdx].src;
+      boxImg.src = zoomables[lbIdx].dataset.full || zoomables[lbIdx].src;
     };
     const close = () => { box.hidden = true; document.body.style.overflow = ''; };
     box.addEventListener('click', close);
