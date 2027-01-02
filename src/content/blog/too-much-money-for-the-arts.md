@@ -48,13 +48,13 @@ This conclusion may make no sense to most nonprofit executives and fundraising p
 
 I began by defining *need* as a measure of how much a nonprofit requires in charitable giving to function. It derives from the same intuition: what happens to an organization that does not receive a grant? On one end of the scale, for organizations with no funding alternatives or reserves, the consequence can be as bad as the organization going under and ceasing operation. On the other end, an organization with substantial funding alternatives and reserves may feel no consequences at all.
 
+This makes need a measure of precarity: the larger an organization’s need relative to its budget, the closer it is to going under when a gift does not arrive. (Fittingly, “precarious” comes from the Latin *precarius*: obtained by asking, held at the favor of another.)
+
 The assumption that follows is that an organization only really *needs* charitable dollars to 1) cover the income gap between earned income and its budget, and 2) be able to hold a reasonable reserve. Everything on top of that is “nice to have”.
 
 <mark>For example, an organization with a large endowment, its own building and significant ticket sales needs less charity than an organization of the same size but without those.</mark>
 
 Need is therefore calculated as the annual budget plus reserve minus earned income. It also assumes that, if charitable giving suddenly stops, each organization first uses up the spendable wealth it already has (physical assets and endowment principal are left out). This logic is quite similar to “demonstrated need” in the student aid terminology (yes, I do have a child in college).
-
-This makes need a measure of precarity: the larger an organization’s need relative to its budget, the closer it is to going under when a gift does not arrive. (Fittingly, “precarious” comes from the Latin *precarius*: obtained by asking, held at the favor of another.)
 
 All the numbers needed to calculate these values appear in the tax filings that nonprofits submit by law (IRS Form 990), which are publicly available. The same filings also tell us how much the organization received in charitable giving that same year. So, now we can compare the need with the gifted dollars.
 
