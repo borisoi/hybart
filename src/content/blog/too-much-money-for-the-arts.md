@@ -54,6 +54,8 @@ The assumption that follows is that an organization only really *needs* charitab
 
 Need is therefore calculated as the annual budget plus reserve minus earned income. It also assumes that, if charitable giving suddenly stops, each organization first uses up the spendable wealth it already has (physical assets and endowment principal are left out). This logic is quite similar to “demonstrated need” in the student aid terminology (yes, I do have a child in college).
 
+This makes need a measure of precarity: the larger an organization’s need relative to its budget, the closer it is to going under when a gift does not arrive. (Fittingly, “precarious” comes from the Latin *precarius*: obtained by asking, held at the favor of another.)
+
 All the numbers needed to calculate these values appear in the tax filings that nonprofits submit by law (IRS Form 990), which are publicly available. The same filings also tell us how much the organization received in charitable giving that same year. So, now we can compare the need with the gifted dollars.
 
 I used this process to evaluate ten years’ worth of tax filings, 2015–2024, of arts nonprofits in the Cincinnati metro that had at least 8 filings in this period and that depend on charitable giving to operate, 59 organizations in total. Here’s what I found.
@@ -72,11 +74,11 @@ So why are we, nonprofit execs and fundraisers, not happy? That’s because this
 
 <small>Figure 1. Giving received relative to need, 2015–2024, by dependence on charity.</small>
 
-On the X axis, I sorted the organizations into four groups by their dependence on charity: how many cents of every dollar they spend must come from charity. The Y axis shows the ratio between money received and need. The horizontal line at 1 marks the point at which charity received matches the need.
+On the X axis, I sorted the organizations into four groups by their dependence on charity: how many cents of every dollar they spend must come from charity: the higher the number, the more precarious the organization. The Y axis shows the ratio between money received and need. The horizontal line at 1 marks the point at which charity received matches the need.
 
 My interpretation of Figure 1 is summarized in the title:
 
-<mark>the less an organization depends on charity, the more it gets relative to its need.</mark>
+<mark>the less an organization’s existence depends on charity, the more it gets.</mark>
 
 - The 11 organizations whose work least depends on giving (under 25¢ per dollar) received 3.2 times their need as a group; the median among them received double its need.
 - The two most dependent groups, 28 organizations in all, received 1.1 and 1.2 times respectively.
@@ -108,7 +110,7 @@ The middle third’s budgets declined about 6%, and their assets grew by the equ
 Also:
 
 - About 93% of the overfunding went to the 31 organizations that depend on charity the least.
-- The 28 organizations that depend on charity the most received just enough to survive. Giving to them rose 25% in dollars against 30% inflation, and their median budget shrank 7% in real terms.
+- The 28 most precarious organizations received just enough to survive. Giving to them rose 25% in dollars against 30% inflation, and their median budget shrank 7% in real terms.
 
 <mark>The variable that predicts the overfunding distribution the best is existing wealth.</mark>
 
