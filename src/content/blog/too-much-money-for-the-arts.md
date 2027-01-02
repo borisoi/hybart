@@ -74,11 +74,11 @@ So why are we, nonprofit execs and fundraisers, not happy? That’s because this
 
 <small>Figure 1. Giving received relative to need, 2015–2024, by dependence on charity.</small>
 
-On the X axis, I sorted the organizations into four groups by their dependence on charity: how many cents of every dollar they spend must come from charity: the higher the number, the more precarious the organization. The Y axis shows the ratio between money received and need. The horizontal line at 1 marks the point at which charity received matches the need.
+On the X axis, I sorted the organizations into four groups by their dependence on charity: how many cents of every dollar they spend must come from charity. The higher the number, the more precarious the organization. The Y axis shows the ratio between money received and need. The horizontal line at 1 marks the point at which charity received matches the need.
 
 My interpretation of Figure 1 is summarized in the title:
 
-<mark>the less an organization’s existence depends on charity, the more it gets.</mark>
+<mark>the less an organization’s existence depends on charity, the more it gets relative to its need.</mark>
 
 - The 11 organizations whose work least depends on giving (under 25¢ per dollar) received 3.2 times their need as a group; the median among them received double its need.
 - The two most dependent groups, 28 organizations in all, received 1.1 and 1.2 times respectively.
